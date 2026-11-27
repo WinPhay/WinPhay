@@ -1,7 +1,7 @@
 ## Hi there 👋
 
-- 🔭 I’m currently working on -> vessel
-- 🌱 I’m currently learning -> Rust, AI and Agentic Development
+- 🔭 I’m currently working on -> vessel, auralis
+- 🌱 I’m currently learning -> Rust, AI and Agentic Development, and tools
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about Nothing
